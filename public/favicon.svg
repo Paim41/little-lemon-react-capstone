@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Little Lemon icon">
+  <rect width="64" height="64" rx="15" fill="#495e57"/>
+  <path d="M17 35c0-13 10-23 24-22 7 1 11 7 10 15-2 16-17 26-29 19-3-2-5-6-5-12Z" fill="#f4ce14"/>
+  <path d="M29 18c4-7 11-9 17-7-3 5-9 7-17 7Z" fill="#e2f4c7"/>
+  <path d="M21 40c8-1 17-9 22-19" fill="none" stroke="#fef8cb" stroke-width="3" stroke-linecap="round"/>
+</svg>
